@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Profil Pradnadibya Imtiyaz Shidqi(Iyaz), Mahasiswa S1 Rekayasa Perangkat Lunak ITS Surabaya.">
+  <title>Iyaz — Mahasiswa RPL ITS</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <!-- Font Google (maks. 2): Plus Jakarta Sans + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- NAVBAR: identitas + navigasi utama (Flexbox) -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a class="brand" href="#beranda" aria-label="Iyaz — kembali ke beranda">Web Profile <span>Iyaz</span></a>
+      <ul class="nav-links">
+        <li><a href="#tentang">Tentang</a></li><li><a href="#proyek">Proyek</a></li><li><a href="#faq">FAQ</a></li><li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <!-- HERO: foto, intro singkat, dan 2 tombol CTA (Flexbox) -->
+    <section class="hero container" id="beranda" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Mahasiswa S1 RPL · ITS Surabaya</p>
+        <h1 id="hero-title">Pradnadibya Imtiyaz <span>Shidqi</span></h1>
+        <p class="hero-lead">Halo, saya <strong>Iyaz</strong> — membangun aplikasi web full-stack dari antarmuka yang rapi hingga basis data yang andal, lengkap dengan pengujian otomatis.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#proyek">Lihat Proyek <span aria-hidden="true">↓</span></a>
+          <a class="btn btn-ghost" href="#kontak">Hubungi Saya</a>
+        </div>
+        <p class="hero-meta"><span>Fokus: Full-stack Web</span><span>Lokasi: Tangerang Selatan, Indonesia</span></p>
+      </div>
+      <figure class="hero-photo">
+        <img src="images/foto-profil.jpeg" alt="Foto profil Pradnadibya Imtiyaz Shidqi" width="480" height="600">
+        <figcaption><span class="status-dot" aria-hidden="true"></span>Terbuka untuk kolaborasi</figcaption>
+      </figure>
+    </section>
+    <!-- TENTANG & KEAHLIAN: cerita singkat + tech stack -->
+    <section class="section" id="tentang" aria-labelledby="tentang-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">01 · Tentang Saya</p>
+          <h2 id="tentang-title">Belajar, membangun, lalu menguji.</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>Saya <strong>Pradnadibya Imtiyaz Shidqi</strong>, biasa dipanggil <strong>Iyaz</strong>. Saat ini saya menempuh S1 Rekayasa Perangkat Lunak di Institut Teknologi Sepuluh Nopember (ITS), Surabaya.</p>
+            <p>Saya senang membangun produk web dari nol: merancang antarmuka, menyusun API, mengelola basis data, hingga menguji alur nyata dengan Playwright dan Go testing.</p>
+          </div>
+          <div class="panel skills">
+            <h3>Keahlian &amp; Tech Stack</h3>
+            <ul class="tags">
+              <li>HTML</li><li>CSS</li><li>JavaScript / TypeScript</li><li>React / Next.js</li><li>Node.js</li><li>Go</li><li>PostgreSQL</li><li>MySQL</li><li>Playwright</li><li>Go testing</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- PROYEK UNGGULAN: 4 kartu dalam CSS Grid -->
+    <section class="section section-alt" id="proyek" aria-labelledby="proyek-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">02 · Proyek Unggulan</p>
+          <h2 id="proyek-title">Empat proyek, beragam pelajaran.</h2>
+          <p class="section-lead">Dari aplikasi absensi hingga rancangan sistem kesehatan berbasis PWA offline-first.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <img src="images/proyek-presensiku.png" alt="Ilustrasi dasbor absensi PresensiKu" width="800" height="450">
+            <div class="project-body">
+              <h3><span>01 · Full-stack Web</span>PresensiKu</h3>
+              <p class="project-desc">Aplikasi absensi full-stack dengan antarmuka Vite/React, API Express/Knex, dan basis data PostgreSQL.</p>
+              <ul class="tags compact"><li>Vite/React</li><li>Express/Knex</li><li>PostgreSQL</li></ul>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="images/proyek-mini-pos.png" alt="Ilustrasi aplikasi kasir Mini POS dan struk pengujian" width="800" height="450">
+            <div class="project-body">
+              <h3><span>02 · Reengineering &amp; QA</span>Mini POS Refactoring</h3>
+              <p class="project-desc">Reengineering aplikasi kasir, pengujian E2E dengan Playwright, serta verifikasi data SQLite dan IndexedDB.</p>
+              <ul class="tags compact"><li>Playwright</li><li>SQLite</li><li>IndexedDB</li></ul>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="images/proyek-cuayo.png" alt="Ilustrasi katalog anime CuayoAnimeList" width="800" height="450">
+            <div class="project-body">
+              <h3><span>03 · Full-stack Web</span>CuayoAnimeList</h3>
+              <p class="project-desc">Katalog anime full-stack dengan Next.js, Jikan API, GitHub OAuth, serta Prisma dan MySQL.</p>
+              <ul class="tags compact"><li>Next.js</li><li>Jikan API</li><li>Prisma/MySQL</li></ul>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="images/proyek-sehat-kepulauan.png" alt="Ilustrasi jejaring rujukan kesehatan Sehat Kepulauan di Maluku" width="800" height="450">
+            <div class="project-body">
+              <h3><span>04 · System Design</span>Sehat Kepulauan</h3>
+              <p class="project-desc">Perancangan sistem &amp; SRS jejaring rujukan dan konsultasi jarak jauh di Maluku berbasis PWA offline-first: IndexedDB, antrean sinkronisasi store-and-forward, dan RBAC.</p>
+              <ul class="tags compact"><li>PWA</li><li>IndexedDB</li><li>RBAC</li></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- FAQ: interaktif dengan elemen details & summary, tanpa JavaScript -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-wrap">
+        <div class="section-heading">
+          <p class="eyebrow">03 · FAQ</p>
+          <h2 id="faq-title">Pertanyaan yang sering muncul.</h2>
+        </div>
+        <details open><summary>Apa fokus utama yang sedang kamu pelajari?</summary>
+          <p>Pengembangan web full-stack: antarmuka React/Next.js, API Node.js atau Go, basis data PostgreSQL/MySQL, serta pengujian otomatis dengan Playwright dan Go testing.</p>
+        </details>
+        <details><summary>Apakah kamu terbuka untuk proyek, magang, atau kolaborasi?</summary>
+          <p>Ya. Saya senang terlibat dalam proyek nyata, magang, atau kolaborasi tim. Silakan sapa lewat email atau GitHub yang tertera di bagian kontak.</p>
+        </details>
+        <details><summary>Bagaimana cara kamu menjaga kualitas kode?</summary>
+          <p>Saya membiasakan pengujian alur nyata, verifikasi data, dan peninjauan ulang struktur kode. Di Mini POS Refactoring, alur kasir diuji dengan Playwright dan datanya diverifikasi di SQLite/IndexedDB.</p>
+        </details>
+        <details><summary>Apakah website ini memakai JavaScript?</summary>
+          <p>Tidak. Website profil ini statis sepenuhnya: HTML5 semantik dan CSS3 murni. FAQ ini interaktif berkat elemen &lt;details&gt; dan &lt;summary&gt; bawaan browser.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <!-- FOOTER: GitHub, email mailto, & sosial media (ganti URL placeholder) -->
+  <footer class="site-footer" id="kontak">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#beranda">Iyaz<span>.</span></a>
+        <p>Membangun web yang rapi, teruji, dan bermanfaat — dari Indonesia untuk banyak orang.</p>
+      </div>
+      <div>
+        <h3>Kontak</h3>
+        <ul class="footer-links">
+          <li><a href="mailto:imtiyazshidqi10@gmail.com">imtiyazshidqi10@gmail.com</a></li>
+          <li><a href="https://github.com/AushIyaz" target="_blank" rel="noopener noreferrer">GitHub · @AushIyaz</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Sosial Media</h3>
+        <ul class="footer-links">
+          <li><a href="https://www.linkedin.com/in/pradnadibya-imtiyaz-315060289/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+		  <li><a href="https://www.instagram.com/radya_ddd/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Pradnadibya Imtiyaz Shidqi · Website Profile Berbasis HTML &amp; CSS murni.</p>
+      <a href="#beranda">Kembali ke atas ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
